@@ -46,7 +46,7 @@ Awesome list for deep learning on medical research
 
 ## Question Answering Systems
 
-* Improving Question Answering by Commonsense-Based Pre-Training [`arxiv`](https://arxiv.org/abs/1809.03568) [`related`](https://github.com/sebastianruder/NLP-progress/blob/master/question_answering.md) ⭐ 22,953 | 🐛 40 | 🌐 Python | 📅 2024-07-28
+* Improving Question Answering by Commonsense-Based Pre-Training [`arxiv`](https://arxiv.org/abs/1809.03568) [`related`](https://github.com/sebastianruder/NLP-progress/blob/master/question_answering.md) ⭐ 22,951 | 🐛 40 | 🌐 Python | 📅 2024-07-28
 
 * Learning Visual Knowledge Memory Networks for Visual Question Answering [`CVPR 2018`](http://openaccess.thecvf.com/content_cvpr_2018/CameraReady/4255.pdf) [`related code`](https://github.com/JamesChuanggg/awesome-vqa) ⭐ 438 | 🐛 6 | 📅 2018-10-07
 
@@ -64,16 +64,16 @@ Awesome list for deep learning on medical research
 
 ## Lesion Detection
 
-* Deep Lesion Graphs in the Wild [`CVPR 2018`](https://arxiv.org/pdf/1711.10535.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 462 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
+* Deep Lesion Graphs in the Wild [`CVPR 2018`](https://arxiv.org/pdf/1711.10535.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 463 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
 
-* DeepLesion: automated mining of large-scale lesion annotations and universal lesion detection with deep learning [`JMI 2018`](https://arxiv.org/pdf/1710.01766.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 462 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
+* DeepLesion: automated mining of large-scale lesion annotations and universal lesion detection with deep learning [`JMI 2018`](https://arxiv.org/pdf/1710.01766.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 463 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
 
-* 3D Context Enhanced Region-based Convolutional Neural Network for End-to-End Lesion Detection [`MICCAI 2018`](https://arxiv.org/pdf/1806.09648.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 462 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
+* 3D Context Enhanced Region-based Convolutional Neural Network for End-to-End Lesion Detection [`MICCAI 2018`](https://arxiv.org/pdf/1806.09648.pdf) [`code`](https://github.com/rsummers11/CADLab/tree/master/lesion_detector_3DCE) ⭐ 463 | 🐛 19 | 🌐 C++ | 📅 2024-08-15
 
 ## Object Dection
 
 * Searching for Efficient Multi-Scale Architectures for Dense Image Prediction [`arxiv`](https://arxiv.org/pdf/1809.04184.pdf)
-  [`related code`](https://github.com/tensorflow/models/tree/master/research/deeplab) ⭐ 77,636 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16 [`related`](https://github.com/bonlime/keras-deeplab-v3-plus) ⭐ 1,375 | 🐛 41 | 🌐 Jupyter Notebook | 📅 2024-11-13
+  [`related code`](https://github.com/tensorflow/models/tree/master/research/deeplab) ⭐ 77,635 | 🐛 1,271 | 🌐 Python | 📅 2026-11-16 [`related`](https://github.com/bonlime/keras-deeplab-v3-plus) ⭐ 1,375 | 🐛 41 | 🌐 Jupyter Notebook | 📅 2024-11-13
 
 * Higher-order Graph Convolutional Networks [`arxiv`](https://arxiv.org/abs/1809.07697) [`related code`](https://github.com/tkipf/gcn) ⭐ 7,419 | 🐛 124 | 🌐 Python | 📅 2023-04-14 [`related code`](https://github.com/tkipf/keras-gcn) ⭐ 792 | 🐛 29 | 🌐 Python | 📅 2021-04-19 [`related code`](https://github.com/tkipf/pygcn) ⭐ 5,396 | 🐛 58 | 🌐 Python | 📅 2020-09-20
 
@@ -219,7 +219,7 @@ Awesome list for deep learning on medical research
 
 * [Awesome-Deepbio](https://github.com/gokceneraslan/awesome-deepbio) ⭐ 1,995 | 🐛 6 | 📅 2021-11-07
 
-* [Deep Learning Papers on Medical Image Analysis](https://github.com/albarqouni/Deep-Learning-for-Medical-Applications) ⭐ 1,615 | 🐛 2 | 🌐 TeX | 📅 2022-04-01
+* [Deep Learning Papers on Medical Image Analysis](https://github.com/albarqouni/Deep-Learning-for-Medical-Applications) ⭐ 1,616 | 🐛 2 | 🌐 TeX | 📅 2022-04-01
 
 * [Awesome-Medical-Imaging](https://github.com/seokkim/Awesome-Medical-Imaging) ⭐ 18 | 🐛 0 | 📅 2017-03-26
 
@@ -229,4 +229,4 @@ Awesome list for deep learning on medical research
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

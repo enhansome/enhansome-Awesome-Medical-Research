@@ -208,7 +208,7 @@
             "open_issues": 40,
             "owner": "sebastianruder",
             "repo": "NLP-progress",
-            "stars": 22953,
+            "stars": 22951,
             "topics": [
               "dialogue",
               "machine-learning",
@@ -312,7 +312,7 @@
             "open_issues": 19,
             "owner": "rsummers11",
             "repo": "CADLab",
-            "stars": 462,
+            "stars": 463,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -333,7 +333,7 @@
             "open_issues": 19,
             "owner": "rsummers11",
             "repo": "CADLab",
-            "stars": 462,
+            "stars": 463,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -354,7 +354,7 @@
             "open_issues": 19,
             "owner": "rsummers11",
             "repo": "CADLab",
-            "stars": 462,
+            "stars": 463,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -381,7 +381,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77636,
+            "stars": 77635,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -821,7 +821,7 @@
             "open_issues": 2,
             "owner": "albarqouni",
             "repo": "Deep-Learning-for-Medical-Applications",
-            "stars": 1615,
+            "stars": 1616,
             "topics": [
               "awesome-list",
               "deep-learning",
@@ -857,7 +857,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:43:40.548Z",
+    "last_updated": "2026-11-29T03:44:13.035Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for deep learning on medical research",
