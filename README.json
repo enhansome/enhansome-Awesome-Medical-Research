@@ -46,7 +46,7 @@
             "open_issues": 19,
             "owner": "DopplerHQ",
             "repo": "awesome-bots",
-            "stars": 4216,
+            "stars": 4215,
             "topics": [
               "alexa",
               "alexa-sdk",
@@ -208,7 +208,7 @@
             "open_issues": 40,
             "owner": "sebastianruder",
             "repo": "NLP-progress",
-            "stars": 22949,
+            "stars": 22947,
             "topics": [
               "dialogue",
               "machine-learning",
@@ -381,7 +381,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77633,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -589,7 +589,7 @@
             "open_issues": 589,
             "owner": "tensorflow",
             "repo": "tensor2tensor",
-            "stars": 17474,
+            "stars": 17475,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -670,7 +670,7 @@
             "open_issues": 7,
             "owner": "google-deepmind",
             "repo": "trfl",
-            "stars": 3129,
+            "stars": 3128,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -857,7 +857,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:13:41.177Z",
+    "last_updated": "2026-12-01T11:46:47.098Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for deep learning on medical research",
