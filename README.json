@@ -19,7 +19,7 @@
             "open_issues": 67,
             "owner": "codertimo",
             "repo": "BERT-pytorch",
-            "stars": 6526,
+            "stars": 6525,
             "topics": [
               "bert",
               "language-model",
@@ -208,7 +208,7 @@
             "open_issues": 40,
             "owner": "sebastianruder",
             "repo": "NLP-progress",
-            "stars": 22947,
+            "stars": 22948,
             "topics": [
               "dialogue",
               "machine-learning",
@@ -377,11 +377,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -402,7 +402,7 @@
             "open_issues": 124,
             "owner": "tkipf",
             "repo": "gcn",
-            "stars": 7419,
+            "stars": 7417,
             "topics": []
           },
           "first_seen": "2026-08-28T06:55:48.845Z"
@@ -643,7 +643,7 @@
             "open_issues": 113,
             "owner": "google",
             "repo": "dopamine",
-            "stars": 10936,
+            "stars": 10937,
             "topics": [
               "ai",
               "google",
@@ -857,7 +857,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:46:47.098Z",
+    "last_updated": "2026-12-02T18:12:42.705Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for deep learning on medical research",
